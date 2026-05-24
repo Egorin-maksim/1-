@@ -1,0 +1,47 @@
+@media (max-width: 580px) {
+  /* header */
+  .header__list {
+    display: none;
+  }
+
+  .menu-buttons__btn {
+    display: none;
+  }
+
+  /* hero */
+  .hero {
+    padding: 48px 0;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  /* trusted */
+  .trusted__list {
+    gap: 20px;
+  }
+
+  /* tasks */
+  .tasks__list {
+    grid-template-columns: 1fr;
+  }
+
+  /* footer */
+  .footer__top {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .cta__checks {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

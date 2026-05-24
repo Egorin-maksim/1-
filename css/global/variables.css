@@ -1,0 +1,17 @@
+:root {
+  --white: #ffffff;
+  --dark-pine-green: #1d2f30;
+
+  /* новые переменные для Whirl */
+  --teal: #1B6F7A;
+  --teal-dark: #145762;
+  --teal-bg: #EAF5F7;
+  --yellow: #F5E642;
+  --pink-bg: #FAE0E4;
+  --blue-bg: #D4EEF5;
+  --gray-bg: #F5F6F7;
+  --border: #E5E7EB;
+  --text: #1A1A2E;
+  --text-muted: #6B7280;
+}
+/* название цвета подбирает сайт color namer: https://colornamer.robertcooper.me/ */

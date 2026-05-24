@@ -1,0 +1,43 @@
+/* ===== ABOUT (WHAT'S WHIRL) ===== */
+.about {
+  padding: 80px 0;
+}
+
+.about__container {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.about__title {
+  font-size: clamp(24px, 3vw, 38px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--text);
+}
+
+.about__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.about__icon {
+  width: 36px;
+  height: 36px;
+  color: var(--teal);
+}
+
+.about__item-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 12px 0 8px;
+}
+
+.about__item-text {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}

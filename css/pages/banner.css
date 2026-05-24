@@ -1,0 +1,107 @@
+/* ===== TEAL BANNER ===== */
+.banner {
+  background: var(--teal);
+  padding: 72px 0;
+}
+
+.banner__container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* illustration */
+.banner__illustration {
+  position: relative;
+  height: 220px;
+}
+
+.banner__chart {
+  position: absolute;
+  bottom: 0; left: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.banner__bar {
+  width: 22px;
+  border-radius: 3px 3px 0 0;
+  background: rgba(255,255,255,0.35);
+}
+
+.banner__pie {
+  position: absolute;
+  bottom: 20px; right: 0;
+  width: 70px; height: 70px;
+  border-radius: 50%;
+  background: conic-gradient(#F9BFCC 0% 40%, #A8D8EA 40% 70%, rgba(255,255,255,0.25) 70% 100%);
+}
+
+.banner__bulb {
+  position: absolute;
+  top: 0; left: 100px;
+  width: 64px;
+}
+
+.banner__bulb svg {
+  width: 100%;
+  height: auto;
+}
+
+/* content */
+.banner__title {
+  font-size: clamp(24px, 3vw, 40px);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.banner__text {
+  font-size: 15px;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.banner__list {
+  margin-bottom: 32px;
+}
+
+.banner__list-item {
+  font-size: 14px;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 10px;
+  padding-left: 22px;
+  position: relative;
+}
+
+.banner__list-item::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--white);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.banner__btn {
+  display: inline-block;
+  border: 1.5px solid rgba(255,255,255,0.6);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 24px;
+  border-radius: 6px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.banner__btn:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: var(--white);
+}

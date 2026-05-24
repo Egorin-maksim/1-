@@ -1,0 +1,27 @@
+@media (max-width: 1200px) {
+  [class*='__container'] {
+    max-width: 850px;
+    padding: 0 20px;
+  }
+
+  .header__menu {
+    gap: 24px;
+  }
+
+  .hero__board {
+    width: 280px;
+    height: 230px;
+  }
+
+  .accordion__container {
+    gap: 40px;
+  }
+
+  .about__container {
+    gap: 40px;
+  }
+
+  .tasks__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

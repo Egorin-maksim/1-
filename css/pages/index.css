@@ -1,0 +1,16 @@
+@import url('./common.css');
+@import url('./header.css');
+@import url('./get-started.css');
+@import url('./accordion.css');
+@import url('./about.css');
+@import url('./banner.css');
+@import url('./tasks.css');
+@import url('./blog.css');
+@import url('./cta.css');
+@import url('./footer.css');
+
+/* медиазапросы для разных устройств */
+@import url('./media/media1200.css') (max-width: 1200px);
+@import url('./media/media768.css') (max-width: 768px);
+@import url('./media/media580.css') (max-width: 580px);
+@import url('./media/media380.css') (max-width: 380px);

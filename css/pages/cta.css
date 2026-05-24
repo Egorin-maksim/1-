@@ -1,0 +1,64 @@
+/* ===== CTA ===== */
+.cta {
+  padding: 80px 0;
+}
+
+.cta__box {
+  background: var(--teal-bg);
+  border-radius: 16px;
+  padding: 64px 72px;
+}
+
+.cta__title {
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 16px;
+  max-width: 500px;
+  line-height: 1.15;
+}
+
+.cta__text {
+  font-size: 15px;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  max-width: 440px;
+  line-height: 1.7;
+}
+
+.cta__btn {
+  display: inline-block;
+  background: var(--teal);
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 12px 28px;
+  border-radius: 6px;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.cta__btn:hover {
+  background: var(--teal-dark);
+  transform: translateY(-1px);
+}
+
+.cta__checks {
+  display: flex;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.cta__check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #555;
+}
+
+.cta__check::before {
+  content: '✓';
+  color: var(--teal);
+  font-weight: 700;
+  font-size: 12px;
+}

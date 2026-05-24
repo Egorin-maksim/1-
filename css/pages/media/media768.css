@@ -1,0 +1,86 @@
+@media (max-width: 768px) {
+  [class*='__container'] {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+
+  /* header */
+  .header__list {
+    gap: 16px;
+  }
+
+  .header__menu {
+    gap: 16px;
+  }
+
+  /* hero */
+  .hero__container {
+    flex-direction: column;
+  }
+
+  .hero__image {
+    justify-content: center;
+  }
+
+  .hero__board {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  /* trusted */
+  .trusted__list {
+    gap: 28px;
+  }
+
+  /* features */
+  .features__container {
+    grid-template-columns: 1fr;
+  }
+
+  /* accordion */
+  .accordion__container {
+    grid-template-columns: 1fr;
+  }
+
+  .accordion__illustration {
+    display: none;
+  }
+
+  /* about */
+  .about__container {
+    grid-template-columns: 1fr;
+  }
+
+  .about__list {
+    grid-template-columns: 1fr;
+  }
+
+  /* banner */
+  .banner__container {
+    grid-template-columns: 1fr;
+  }
+
+  .banner__illustration {
+    display: none;
+  }
+
+  /* tasks */
+  .tasks__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* blog */
+  .blog__list {
+    grid-template-columns: 1fr;
+  }
+
+  /* cta */
+  .cta__box {
+    padding: 40px 32px;
+  }
+
+  /* footer */
+  .footer__top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
